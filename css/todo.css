@@ -1,0 +1,31 @@
+.main {
+  top: 0;
+  height: 70vh;
+}
+
+.todo__list div {
+  padding: 2.5% 0;
+  margin: 0.25% 5%;
+  border: 1px solid var(--main-line);
+  background-color: white;
+  border-radius: 5px;
+}
+
+.todo__list span {
+  opacity: 0.75;
+  text-align: center;
+}
+
+.todo__list button {
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  margin: 0 10px;
+  border-radius: 50%;
+  border-color: lightgray;
+}
+
+.todo__list .last-child {
+  background-color: gray;
+  border: 1px solid lightgray;
+}

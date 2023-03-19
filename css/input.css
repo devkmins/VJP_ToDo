@@ -1,0 +1,25 @@
+#submit {
+  margin: 5px;
+}
+
+#submit #save-btn,
+#submit #text {
+  background-color: var(--main-deep-green);
+  border: 1px solid teal;
+}
+
+#submit #save-btn {
+  width: 10%;
+  padding: 7.5px 0;
+  color: white;
+}
+
+#submit #text {
+  width: 85%;
+  padding: 7.5px 0;
+}
+
+#submit #text::placeholder {
+  color: white;
+  padding-left: 15px;
+}
